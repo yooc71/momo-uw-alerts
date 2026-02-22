@@ -1,0 +1,21 @@
+# ==========================================
+# SENSITIVE FILES - NEVER COMMIT THESE
+# ==========================================
+config.yaml          # Your real config with Discord webhook & secrets
+*.log                # Log files
+trading_agent.log
+
+# ==========================================
+# RUNTIME FILES
+# ==========================================
+momo_alerts_queue.json   # Live queue, reset on each run
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# ==========================================
+# PERSONAL / TEMP FILES
+# ==========================================
+*.txt
+START-AGENT.command alias

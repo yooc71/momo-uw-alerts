@@ -1,0 +1,49 @@
+# ==========================================
+# COPY THIS FILE TO config.yaml
+# THEN FILL IN YOUR OWN VALUES
+# ==========================================
+
+discord:
+  webhook_url: https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN
+
+ibkr:
+  host: 127.0.0.1
+  account_type: paper      # 'paper' or 'live'
+  port: 7497               # 7497 = paper, 7496 = live
+  client_id: 1
+
+data:
+  primary_source: ibkr
+  demo_mode: false
+  scan_interval_seconds: 300
+
+trading:
+  enabled: false           # KEEP FALSE unless you want auto-trading
+  max_position_size_pct: 5.0
+  max_daily_loss_pct: 3.0
+  max_positions: 5
+
+strategies:
+  STR001_enabled: true
+  min_confidence: 75
+
+risk:
+  default_stop_loss_pct: 50
+  default_take_profit_pct: 100
+
+universe:
+- SPY
+- RKLB
+- ASTS
+- LUNR
+- SATL
+- SPIR
+- RDW
+- SIDU
+- TMC
+- MP
+- IE
+
+logging:
+  level: DEBUG
+  file: logs/trading_agent.log
